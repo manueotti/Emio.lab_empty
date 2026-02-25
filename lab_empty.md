@@ -29,8 +29,7 @@ Also use the `highlight` container to display any information you want to highli
 
 <!--Python Packages-->
 :::: collapse Install Additional Python Packages
-#include(assets/labs/lab_empty/modules/site-packages/README.md)
-::::
+
 
 
 
