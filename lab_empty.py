@@ -22,7 +22,6 @@ def createScene(rootnode):
     if not emio.isValid():
         return
 
-    simulation.addChild(emio)
     addSolvers(emio, rayleighMass=0, rayleighStiffness=0)
 
     emio.attachCenterPartToLegs()

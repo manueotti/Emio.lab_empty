@@ -19,7 +19,6 @@ Use the `highlight` container to display warning messages.
 ::: highlight
 #icon("info") **Info:**
 
-Also use the `highlight` container to display any information you want to highlight. 
 :::
 
 <!--Add sections -->
