@@ -27,4 +27,4 @@ def createScene(rootnode):
 
     emio.attachCenterPartToLegs()
     assemblycontroller = AssemblyController(emio)
-    emio.addObject(assemblycontroller)
+    #emio.addObject(assemblycontroller)
