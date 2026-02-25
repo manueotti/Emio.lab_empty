@@ -12,14 +12,12 @@ Describe your lab in few sentences.
 ::: highlight
 #icon("warning") **Warning:**
 
-Use the `highlight` container to display warning messages. 
 :::
 
 <!--Highlight information -->
 ::: highlight
 #icon("info") **Info:**
 
-Also use the `highlight` container to display any information you want to highlight. 
 :::
 
 <!--Add sections -->
