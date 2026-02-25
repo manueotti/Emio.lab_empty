@@ -12,7 +12,6 @@ Describe your lab in few sentences.
 ::: highlight
 #icon("warning") **Warning:**
 
-Use the `highlight` container to display warning messages. 
 :::
 
 <!--Highlight information -->
